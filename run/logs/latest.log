@@ -1,82 +1,51 @@
-[04:28:41] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.4+7-LTS; Eclipse Adoptium Temurin-25.0.4+7) on Windows 11 10.0 (amd64)
-[04:28:41] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-277-ver/26.3@1f0289c (2026-12-12T21:58:22Z) for Minecraft 26.3
-[04:28:41] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
-[04:28:41] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
-[04:28:41] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+[15:28:54] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.4+7-LTS; Eclipse Adoptium Temurin-25.0.4+7) on Windows 11 10.0 (amd64)
+[15:28:54] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-277-ver/26.3@1f0289c (2026-12-12T21:58:22Z) for Minecraft 26.3
+[15:28:54] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[15:28:55] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
+[15:28:55] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
  - EnchantMaker (1.0-SNAPSHOT)
-[04:28:47] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
-[04:28:47] [ServerMain/WARN]: You have used the Paper command line EULA agreement flag.
-[04:28:47] [ServerMain/WARN]: By using this setting you are indicating your agreement to Mojang's EULA (https://aka.ms/MinecraftEULA).
-[04:28:47] [ServerMain/WARN]: If you do not agree to the above EULA please stop your server and remove this flag immediately.
-[04:28:47] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[04:28:47] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 673.1ms
-[04:28:50] [Worker-Main-1/INFO]: Loaded 1866 advancements
-[04:28:50] [Server thread/INFO]: Starting minecraft server version 26.3
-[04:28:50] [Server thread/INFO]: Loading properties
-[04:28:50] [Server thread/INFO]: This server is running Paper version 26.3-277-ver/26.3@1f0289c (2026-12-12T21:58:22Z) (Implementing API version 26.3.build.277-stable)
-[04:28:50] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
-[04:28:50] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[04:28:50] [Server thread/INFO]: Using 4 threads for Netty based IO
-[04:28:51] [Server thread/INFO]: [MoonriseCommon] Paper is using 2 worker threads, 1 I/O threads
-[04:28:51] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (performance test)
-[04:28:51] [Server thread/INFO]: Default game type: SURVIVAL
-[04:28:51] [Server thread/INFO]: Generating keypair
-[04:28:51] [Server thread/INFO]: Starting Minecraft server on *:25565
-[04:28:51] [Server thread/INFO]: Paper: Using Java compression from Velocity.
-[04:28:51] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
-[04:28:52] [Server thread/INFO]: [EnchantMaker] Loading server plugin EnchantMaker v1.0-SNAPSHOT
-[04:28:52] [Server thread/INFO]: Preparing level "world"
-[04:28:52] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
-[04:28:52] [Server thread/INFO]: Preparing spawn area: 100%
-[04:28:52] [Server thread/INFO]: Prepared spawn area in 3 ms
-[04:28:52] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
-[04:28:52] [Server thread/INFO]: Prepared spawn area in 2 ms
-[04:28:52] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
-[04:28:52] [Server thread/INFO]: Prepared spawn area in 1 ms
-[04:28:52] [Server thread/INFO]: Done preparing level "world" (0.699s)
-[04:28:52] [Server thread/INFO]: [EnchantMaker] Enabling EnchantMaker v1.0-SNAPSHOT
-[04:28:52] [Server thread/INFO]: [EnchantMaker] 
+[15:29:00] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[15:29:00] [ServerMain/WARN]: You have used the Paper command line EULA agreement flag.
+[15:29:00] [ServerMain/WARN]: By using this setting you are indicating your agreement to Mojang's EULA (https://aka.ms/MinecraftEULA).
+[15:29:00] [ServerMain/WARN]: If you do not agree to the above EULA please stop your server and remove this flag immediately.
+[15:29:01] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[15:29:01] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 824.5ms
+[15:29:04] [Worker-Main-1/INFO]: Loaded 1866 advancements
+[15:29:04] [Server thread/INFO]: Starting minecraft server version 26.3
+[15:29:04] [Server thread/INFO]: Loading properties
+[15:29:04] [Server thread/INFO]: This server is running Paper version 26.3-277-ver/26.3@1f0289c (2026-12-12T21:58:22Z) (Implementing API version 26.3.build.277-stable)
+[15:29:04] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[15:29:04] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[15:29:04] [Server thread/INFO]: Using 4 threads for Netty based IO
+[15:29:04] [Server thread/INFO]: [MoonriseCommon] Paper is using 2 worker threads, 1 I/O threads
+[15:29:04] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (performance test)
+[15:29:05] [Server thread/INFO]: Default game type: SURVIVAL
+[15:29:05] [Server thread/INFO]: Generating keypair
+[15:29:05] [Server thread/INFO]: Starting Minecraft server on *:25565
+[15:29:05] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[15:29:05] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[15:29:05] [Server thread/INFO]: [EnchantMaker] Loading server plugin EnchantMaker v1.0-SNAPSHOT
+[15:29:05] [Server thread/INFO]: Preparing level "world"
+[15:29:06] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[15:29:06] [Server thread/INFO]: Preparing spawn area: 100%
+[15:29:06] [Server thread/INFO]: Prepared spawn area in 2 ms
+[15:29:06] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[15:29:06] [Server thread/INFO]: Prepared spawn area in 1 ms
+[15:29:06] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[15:29:06] [Server thread/INFO]: Preparing spawn area: 100%
+[15:29:06] [Server thread/INFO]: Prepared spawn area in 2 ms
+[15:29:06] [Server thread/INFO]: Done preparing level "world" (0.611s)
+[15:29:06] [Server thread/INFO]: [EnchantMaker] Enabling EnchantMaker v1.0-SNAPSHOT
+[15:29:06] [Server thread/INFO]: [EnchantMaker] 
  ------------------------------
  Enchant Maker Plugin Enabled!
  ------------------------------
-[04:28:53] [Server thread/INFO]: [spark] Starting background profiler...
-[04:28:53] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
-[04:28:53] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[04:28:53] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[04:28:53] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[04:28:53] [Server thread/INFO]: Running delayed init tasks
-[04:28:53] [Server thread/INFO]: Done (13.438s)! For help, type "help"
-[04:29:02] [Server thread/INFO]: System chat: Stopping the server
-[04:29:02] [Server thread/INFO]: Stopping server
-[04:29:02] [Server thread/INFO]: [EnchantMaker] Disabling EnchantMaker v1.0-SNAPSHOT
-[04:29:02] [Server thread/INFO]: [EnchantMaker] 
- ------------------------------
- Enchant Maker Plugin Disabled!
- ------------------------------
-[04:29:02] [Server thread/INFO]: Saving players
-[04:29:02] [Server thread/INFO]: Saving worlds
-[04:29:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.00s
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
-[04:29:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.00s
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
-[04:29:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.00s
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
-[04:29:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
-[04:29:02] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
-[04:29:02] [Server thread/INFO]: All RegionFile I/O tasks to complete
-[04:29:02] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
-[04:29:02] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
+[15:29:06] [Server thread/INFO]: [spark] Starting background profiler...
+[15:29:06] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[15:29:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[15:29:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[15:29:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[15:29:06] [Server thread/INFO]: Running delayed init tasks
+[15:29:06] [Server thread/INFO]: Done (12.808s)! For help, type "help"
+[15:29:22] [Server thread/INFO]: 
+ Enchantment : test created

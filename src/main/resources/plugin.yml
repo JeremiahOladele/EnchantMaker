@@ -1,0 +1,8 @@
+name: EnchantMaker
+version: '${version}'
+
+main: net.storryteller.enchantMaker.EnchantMaker
+api-version: '26.3'
+load: POSTWORLD
+
+authors: [ StoryTeller ]

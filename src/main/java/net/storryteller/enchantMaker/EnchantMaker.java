@@ -1,7 +1,6 @@
 package net.storryteller.enchantMaker;
 
 import net.storryteller.enchantMaker.api.EnchantmentCreator;
-import net.storryteller.enchantMaker.api.LogHelper;
 import net.storryteller.enchantMaker.internal.commands.EnchantmentCommand;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.PluginCommand;
@@ -54,7 +53,6 @@ public final class EnchantMaker extends JavaPlugin {
 
     public void registerClasses() {
         EnchantmentCreator.instantiate(this);
-        LogHelper.instantiate(this);
     }
 
     private void registerCommands() {

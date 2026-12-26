@@ -6,9 +6,7 @@ import net.storryteller.enchantMaker.api.enums.EnchantTriggers;
 import net.storryteller.enchantMaker.internal.ReadEnchantments;
 import org.bukkit.plugin.Plugin;
 
-import java.io.File;
-import java.io.FileWriter;
-import java.io.IOException;
+import java.io.*;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.Collections;
@@ -16,13 +14,14 @@ import java.util.Collections;
 import static net.storryteller.enchantMaker.EnchantMaker.*;
 
 public class EnchantmentCreator {
-
-    private static Path enchantmentPath;
+    private static Plugin instance;
+    public static Path enchantmentPath;
 
     private static File file;
     private static Gson gson;
 
-    public static void instantiate(Plugin instance) {
+    public static void instantiate(Plugin plugin) {
+        instance = plugin;
         enchantmentPath = instance.getDataFolder().toPath().resolve("enchants");
 
         try {
@@ -53,6 +52,22 @@ public class EnchantmentCreator {
             gson.toJson(data, writer);
         } catch (IOException e) {
             e.printStackTrace();
+        }
+    }
+
+    public static EnchantmentData getEnchantData(String name) {
+        File file = new File(instance.getDataFolder(), name);
+
+        if (!file.exists()) {
+            return null;
+        }
+
+        try (Reader reader = new FileReader(file)) {
+            return gson.fromJson(reader, EnchantmentData.class);
+        } catch (IOException e) {
+            instance.getLogger().severe("Failed to load " + name);
+            e.printStackTrace();
+            return null;
         }
     }
 }

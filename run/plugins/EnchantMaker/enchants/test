@@ -1,0 +1,7 @@
+{
+  "enchantmentName": "test",
+  "maxEnchantmentLevel": 3,
+  "triggers": [
+    "CLICK"
+  ]
+}
